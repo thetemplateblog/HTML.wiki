@@ -21,7 +21,7 @@ The first step to getting started with using Arrange is to include the CSS file 
 <link href="/path/to/arrange.css" rel="stylesheet">
 ```
 
-**Note:** you'll want to change the path of your `href` attribute to point to the actual file, wherever it's located on your server.
+> **Note:** you'll want to change the path of your `href` attribute to point to the actual file, wherever it's located on your server.
 
 That's it, you should be good to go. Arrange doesn't have any JavaScript components to make it work, everything is contained in that one CSS file.
 
@@ -67,7 +67,7 @@ These classes have been included to work with the different ways that you might 
 
 
 ## Nesting Grids
-Grids can be nested That might look something like this:
+Grids can be nested. That might look something like this:
 
 ```html
 <div class="row">
@@ -86,7 +86,7 @@ Grids can be nested That might look something like this:
 </div>
 ```
 
-**Note:** the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable the column expand to the sub-columns that it holds.
+> **Note:** the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable the column expand to the sub-columns that it holds.
 
 ## Offsets
 If you want to leave some white space between columns, you'll use the `offset` classes. These use the same set of numbers and number-aliases above, but are prepended by `offset-by-`. For example, let's say you wanted to have two columns, but leave a little room between them, you might do something like this:
@@ -129,7 +129,7 @@ This would work like this:
 </div>
 ```
 
-**Note:** in the CSS file itself, the reverse classes are the second section of `arrange.css`. If you aren't going to use the reverse classes, it is recommended this section from the file to save on file-size.
+> **Note:** in the CSS file itself, the reverse classes are the second section of `arrange.css`. If you aren't going to use the reverse classes, it is recommended this section from the file to save on file-size.
 
 
 ## Off-Grid Equal-Width Columns
