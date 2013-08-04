@@ -4,6 +4,8 @@ The sections covered in this document:
 
 - [Getting Started](Arrange/#getting-started)
 - [Basic Usage](Arrange/#basic-usage)
+- [Class Aliases](Arrange/#class-aliases)
+- [Nesting Grids](Arrange/#nesting-grids)
 
 
 ## Getting Started
@@ -49,9 +51,34 @@ There are a couple of aliases in place to let you use the words that make sense 
 - Rather than specifying the number of columns to span, you can also use the width that you're trying to accomplish with the following helpers:
    - `one` can be `twelfth` or `one-twelfth`
    - `two` can be `sixth` or `one-sixth`
-   - `three` can be `quarter` or `one-quarter` or `one-fourth`
+   - `three` can be `quarter` or `fourth` or `one-quarter` or `one-fourth`
    - `four` can be `third` or `one-third`
    - `six` can be `half` or `one-half`
    - `eight` can be `two-thirds`
    - `nine` can be `three-quarters` or `three-fourths`
    - `twelve` can be `full`
+
+These classes have been included to work with the different ways that you might think about column widths. If you choose to use the fraction-based names, instead of columns adding up to twelve, they should total to one.
+
+
+## Nesting Grids
+Grids can be nested That might look something like this:
+
+```html
+<div class="row">
+    <div class="four columns">
+        <!-- this would be a 1/3-width column -->
+    </div>
+    <div class="eight columns row">
+        <!-- this would be a 2/3-width column that can hold its own columns -->
+        <div class="six columns">
+            <!-- this would be 1/2-width of the 2/3-width column -->
+        </div>
+        <div class="six columns">
+            <!-- this would also be 1/2-width of the 2/3-width column -->
+        </div>
+    </div>
+</div>
+```
+
+Note that the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable the column expand to the sub-columns that it holds.
