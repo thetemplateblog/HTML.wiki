@@ -10,6 +10,7 @@
 - [Responsiveness](Arrange#responsiveness)
 - [Reverse Order](Arrange#reverse-order)
 - [Off-Grid Equal-Width Columns](Arrange#off-grid-equal-width-columns)
+- [Reducing File Size](Arrange#reducing-file-size)
 
 
 ## Getting Started
@@ -159,3 +160,18 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
 - Each of these sets comes with the same `reverse` option as that of the standard columns
 - The set of `one-eighth` columns don't include widths and offsets for even numbers; for those, you should use the `one-fourth` columns and offsets that come with the standard grid
 - These are called "off-grid" columns because they don't align to the twelve-column grid; each of these sets will work best by themselves (with the noted exception of the `one-eighth` columns); these will, however, work fine on their own or as sub-columns within standard-columned layouts
+
+
+## Reducing File Size
+
+As noted in some of the above sections, the full code of *Arrange* is perforated into three sections:
+
+- The core grid
+- Reverse grid styles
+- Off-grid equal-width columns
+
+Only the *core grid* is needed, if the other sections aren't being used, it is recommended that they be removed to save on file size. To find the perforation points, find the following line:
+
+```css
+/* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
+```
