@@ -155,6 +155,6 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
 
 #### Notes on these Special Columns
 
-- In the CSS file itself, the these classes are the third section of `arrange.css`. If you aren't going to use these classes, it is recommended this section from the file to save on file-size.
+- In the CSS file itself, the these classes are the third section of `arrange.css`; if you aren't going to use these classes, it is recommended this section from the file to save on file-size
 - Each of these sets comes with the same `reverse` option as that of the standard columns
 - The set of `one-eighth` columns don't include widths and offsets for even numbers; for those, you should use the `one-fourth` columns and offsets that come with the standard grid
