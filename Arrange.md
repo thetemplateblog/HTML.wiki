@@ -84,7 +84,7 @@ Grids can be nested That might look something like this:
 </div>
 ```
 
-Note that the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable the column expand to the sub-columns that it holds.
+**Note:** the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable the column expand to the sub-columns that it holds.
 
 ## Offsets
 If you want to leave some white space between columns, you'll use the `offset` classes. These use the same set of numbers and number-aliases above, but are prepended by `offset-by-`. For example, let's say you wanted to have two columns, but leave a little room between them, you might do something like this:
@@ -126,3 +126,14 @@ This would work like this:
     </div>
 </div>
 ```
+
+**Note:** in the CSS file itself, the reverse classes are the second section of `arrange.css`. If you aren't going to use the reverse classes, it is recommended this section from the file to save on file-size.
+
+
+## Off-Grid Equal-Width Columns
+
+Sometimes you'll need to break out of the twelve-column system, and *Arrange* gives you the tools to do so. Included with the standard columns are the following off-grid systems:
+
+- One-fifth columns
+- One-seventh columns
+- One-eighth columns (which can be used in conjunction with `one-fourth` and `half` columns)
