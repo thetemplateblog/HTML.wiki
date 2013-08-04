@@ -7,6 +7,8 @@ The sections covered in this document:
 - [Class Aliases](Arrange/#class-aliases)
 - [Nesting Grids](Arrange/#nesting-grids)
 - [Offsets](Arrange/#offsets)
+- [Responsiveness](Arrange/#responsiveness)
+- [Reverse Order](Arrange/#reverse-order)
 
 
 ## Getting Started
@@ -99,3 +101,28 @@ If you want to leave some white space between columns, you'll use the `offset` c
 ```
 
 This is a full row (because `six` plus `five` plus the offset-by-`one` makes twelve).
+
+
+## Responsiveness
+
+*Arrange* doesn't try to handle responsiveness out-of-the-box; it only handles laying out columns into a flexible grid. That is by design. Grid columns can be made responsive through media queries, but that all must be done manually, as it isn't something that can be properly guessed out-of-the-box.
+
+Use break points that make sense to your project and adjust from there.
+
+
+## Reverse Order
+
+Sometimes for responsiveness you don't want your left columns coming before your right columns. This is where `reverse` comes in. By specifying this class on your `row` element, columns within will float right instead of left, reversing the order that they show up on the page.
+
+This would work like this:
+
+```html
+<div class="reverse row">
+    <div class="four columns">
+        <!-- this would be a 1/3-width column -->
+    </div>
+    <div class="eight columns">
+        <!-- this would be a 2/3-width column -->
+    </div>
+</div>
+```
