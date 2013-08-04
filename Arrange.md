@@ -11,7 +11,7 @@ The sections covered in this document:
 The first step to getting started with using Arrange is to include the CSS file on your page. You can do this with a call that looks like so:
 
 ```html
-<link href="arrange.css" rel="stylesheet">
+<link href="/path/to/arrange.css" rel="stylesheet">
 ```
 
 **Note:** you'll want to change the path of your `href` attribute to point to the actual file, wherever it's located on your server.
@@ -35,5 +35,23 @@ In its most basic for, *Arrange* will work something like this:
 
 What's happening here:
 
-- An element with the class row wraps the columns you wish to set up, this element is responsible for clearing your columns (which are floated) so that as content in the columns expand, the row expands with it
-- Child elements with the class columns and the number of columns to span are included within, each of these elements is being floated left
+- An element with the class `row` wraps the columns you wish to set up, this element is responsible for clearing your columns (which are floated) so that as content in the columns expand, the row expands with it
+- Child elements with the class `columns` and the number of columns to span are included within, each column element is being floated left
+
+The important thing to note is that the number of columns used add up to twelve.
+
+## Class Aliases
+
+There are a couple of aliases in place to let you use the words that make sense to you.
+
+- You can use the class row or container for the element holding columns
+- You can use the class columns or column for the elements that are spanning columns
+- Rather than specifying the number of columns to span, you can also use the width that you're trying to accomplish with the following helpers:
+   - one can be twelfth or one-twelfth
+   - two can be sixth or one-sixth
+   - three can be quarter or one-quarter or one-fourth
+   - four can be third or one-third
+   - six can be half or one-half
+   - eight can be two-thirds
+   - nine can be three-quarters or three-fourths
+   - twelve can be full
