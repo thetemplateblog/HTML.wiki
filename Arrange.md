@@ -9,6 +9,7 @@
 - [Offsets](Arrange#offsets)
 - [Responsiveness](Arrange#responsiveness)
 - [Reverse Order](Arrange#reverse-order)
+- [Off-Grid Equal-Width Columns](Arrange#off-grid-equal-width-columns)
 
 
 ## Getting Started
@@ -132,8 +133,28 @@ This would work like this:
 
 ## Off-Grid Equal-Width Columns
 
-Sometimes you'll need to break out of the twelve-column system, and *Arrange* gives you the tools to do so. Included with the standard columns are the following off-grid systems:
+Sometimes you'll need to break out of the twelve-column system, and *Arrange* gives you the tools to do so. Included with the standard columns are the following off-grid systems, each with their own class aliases for determining column widths:
 
-- One-fifth columns
-- One-seventh columns
+- One-fifth columns, with the following available classes:
+   - `one-fifth` or `fifth` for column width, `offset-by-one-fifth` or `offset-by-fifth` for offset
+   - `two-fifths` for column width, `offset-by-two-fifths` for offset
+   - `three-fifths` for column width, `offset-by-three-fifths` for offset
+   - `four-fifths` for column width, `offset-by-four-fifths` for offset
+- One-seventh columns, with the following available classes:
+   - `one-seventh` or `seventh` for column width, `offset-by-one-seventh` or `offset-by-seventh` for offset
+   - `two-sevenths` for column width, `offset-by-two-sevenths` for offset
+   - `three-sevenths` for column width, `offset-by-three-sevenths` for offset
+   - `four-sevenths` for column width, `offset-by-four-sevenths` for offset
+   - `five-sevenths` for column width, `offset-by-five-sevenths` for offset
+   - `six-sevenths` for column width, `offset-by-six-sevenths` for offset
 - One-eighth columns (which can be used in conjunction with `one-fourth` and `half` columns)
+   - `one-eighth` or `eighth` for column width, `offset-by-one-eighth` or `offset-by-eighth` for offset
+   - `three-eighths` for column width, `offset-by-three-eighths` for offset
+   - `five-eighths` for column width, `offset-by-five-eighths` for offset
+   - `seven-eighths` for column width, `offset-by-seven-eighths` for offset
+
+#### Notes on these Special Columns
+
+- In the CSS file itself, the these classes are the third section of `arrange.css`. If you aren't going to use these classes, it is recommended this section from the file to save on file-size.
+- Each of these sets comes with the same `reverse` option as that of the standard columns
+- The set of `one-eighth` columns don't include widths and offsets for even numbers; for those, you should use the `one-fourth` columns and offsets that come with the standard grid
