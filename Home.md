@@ -2,4 +2,4 @@ Welcome to the project documentation. Here you will find out more about parts of
 
 ## Table of Contents
 
-- [Arrange](./Arrange) - a simple, flexible grid
+- [Arrange](./wiki/Arrange) - a simple, flexible grid
