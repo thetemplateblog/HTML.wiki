@@ -44,14 +44,14 @@ The important thing to note is that the number of columns used add up to twelve.
 
 There are a couple of aliases in place to let you use the words that make sense to you.
 
-- You can use the class row or container for the element holding columns
-- You can use the class columns or column for the elements that are spanning columns
+- You can use the class `row` or `container` for the element holding columns
+- You can use the class `columns` or `column` for the elements that are spanning columns
 - Rather than specifying the number of columns to span, you can also use the width that you're trying to accomplish with the following helpers:
-   - one can be twelfth or one-twelfth
-   - two can be sixth or one-sixth
-   - three can be quarter or one-quarter or one-fourth
-   - four can be third or one-third
-   - six can be half or one-half
-   - eight can be two-thirds
-   - nine can be three-quarters or three-fourths
-   - twelve can be full
+   - `one` can be `twelfth` or `one-twelfth`
+   - `two` can be `sixth` or `one-sixth`
+   - `three` can be `quarter` or `one-quarter` or `one-fourth`
+   - `four` can be `third` or `one-third`
+   - `six` can be `half` or `one-half`
+   - `eight` can be `two-thirds`
+   - `nine` can be `three-quarters` or `three-fourths`
+   - `twelve` can be `full`
