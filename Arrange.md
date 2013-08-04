@@ -2,13 +2,13 @@
 
 #### Sections Covered in this Document
 
-- [Getting Started](Arrange/#getting-started)
-- [Basic Usage](Arrange/#basic-usage)
-- [Class Aliases](Arrange/#class-aliases)
-- [Nesting Grids](Arrange/#nesting-grids)
-- [Offsets](Arrange/#offsets)
-- [Responsiveness](Arrange/#responsiveness)
-- [Reverse Order](Arrange/#reverse-order)
+- [Getting Started](Arrange#getting-started)
+- [Basic Usage](Arrange#basic-usage)
+- [Class Aliases](Arrange#class-aliases)
+- [Nesting Grids](Arrange#nesting-grids)
+- [Offsets](Arrange#offsets)
+- [Responsiveness](Arrange#responsiveness)
+- [Reverse Order](Arrange#reverse-order)
 
 
 ## Getting Started
