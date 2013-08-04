@@ -1,4 +1,7 @@
-*Arrange* is a very simple, flexible grid framework for quick-building, prototyping, or production-level code.
+*Arrange* is a very simple, flexible grid framework for quick-building, prototyping, or production-level code. Sections covered in this document:
+
+- [Getting Started](Arrange/#getting-started)
+- [Core Concepts](Arrange/#core-concepts)
 
 
 ## Getting Started
