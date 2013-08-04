@@ -1,7 +1,7 @@
 *Arrange* is a very simple, flexible grid framework for quick-building, prototyping, or production-level code. Sections covered in this document:
 
 - [Getting Started](Arrange/#getting-started)
-- [Core Concepts](Arrange/#core-concepts)
+- [Core Concepts & Features](Arrange/#core-concepts)
 
 
 ## Getting Started
@@ -17,12 +17,18 @@ The first step to getting started with using Arrange is to include the CSS file 
 That's it, you should be good to go. Arrange doesn't have any JavaScript components to make it work, everything is contained in that one CSS file.
 
 
-## Core Concepts
+## Core Concepts & Features
 
-There are a couple of core concepts you'll want to understand to know how *Arrange* works.
+There are a couple of core concepts and features you'll want to understand to know how *Arrange* works.
 
 ### Containing Element
 Each set of columns should be held within a container element. This element should have either the `container` or `row` class applied to it. This will ensure that the element is self-clearing, expanding to the height of the tallest column within itself.
 
 ### A Twelve Column System
 *Arrange* is a based upon a twelve-column grid. This means that column sizes (including offsets) will ideally add up to twelve. This rule does not apply to the special off-grid equal-width-columns that also come with *Arrange*.
+
+### Nestable & Reversable
+*Arrange* columns can be nested and also laid out in reverse order. These features will help you quickly layout full and rather complex pages that can easily be adjusted for smaller or larger screens as needed.
+
+### Perforated Code Sections
+The *Arrange* file is broken into three parts: the core grid, the reverse grid, and off-grid equal-column layouts. The core grid is the *only* required piece, if you aren't using the reverse grid or the off-grid equal-column layouts, you can safely remove these from the file to trim the file-size down quite a bit.
