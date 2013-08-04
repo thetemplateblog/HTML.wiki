@@ -175,3 +175,5 @@ Only the *core grid* is needed, if the other sections aren't being used, it is r
 ```css
 /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
 ```
+
+Furthermore, the off-grid columns are grouped by their systems. If you only need one of the three systems (either one-fifth, one-seventh, or one-eighth), removing the other two systems is recommended to save on file size.
