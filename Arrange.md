@@ -1,6 +1,6 @@
 *Arrange* is a very simple, flexible grid framework for quick-building, prototyping, or production-level code.  Its goal is to help you by doing as little as possible while staying out of your way.
 
-The sections covered in this document:
+#### Sections Covered in this Document
 
 - [Getting Started](Arrange/#getting-started)
 - [Basic Usage](Arrange/#basic-usage)
