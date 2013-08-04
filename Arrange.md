@@ -6,6 +6,7 @@ The sections covered in this document:
 - [Basic Usage](Arrange/#basic-usage)
 - [Class Aliases](Arrange/#class-aliases)
 - [Nesting Grids](Arrange/#nesting-grids)
+- [Offsets](Arrange/#offsets)
 
 
 ## Getting Started
@@ -82,3 +83,19 @@ Grids can be nested That might look something like this:
 ```
 
 Note that the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable the column expand to the sub-columns that it holds.
+
+## Offsets
+If you want to leave some white space between columns, you'll use the `offset` classes. These use the same set of numbers and number-aliases above, but are prepended by `offset-by-`. For example, let's say you wanted to have two columns, but leave a little room between them, you might do something like this:
+
+```html
+<div class="row">
+    <div class="six columns">
+        <!-- this would be a 1/2-width column -->
+    </div>
+    <div class="five columns offset-by-one">
+        <!-- this would be a 5/12-width column pushed over a 1/12-width column -->
+    </div>
+</div>
+```
+
+This is a full row (because `six` plus `five` plus the offset-by-`one` makes twelve).
