@@ -161,7 +161,7 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
 
 ### Notes on these Special Columns
 
-- In the CSS file itself, the these classes are the third section of `arrange.css`; if you aren't going to use these classes, it is recommended this section from the file to save on file-size
+- In the CSS file itself, the these classes are grouped together into a [perforated section](Arrange#reducing-file-size); if you aren't going to use these classes, it is recommended this section from the file to save on file-size
 - Each of these sets comes with the same `reverse` option as that of the standard columns
 - The set of `one-eighth` columns don't include widths and offsets for even numbers; for those, you should use the `one-fourth` columns and offsets that come with the standard grid
 - These are called "off-grid" columns because they don't align to the twelve-column grid; each of these sets will work best by themselves (with the noted exception of the `one-eighth` columns); these will, however, work fine on their own or as sub-columns within standard-columned layouts
