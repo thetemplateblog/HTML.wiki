@@ -182,11 +182,14 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
 
 As noted in some of the above sections, the full code of *Arrange* is perforated into three sections:
 
-- The core grid
+- The core grid with offsets
+- The gutterless grid with offsets
 - Reverse grid styles
+- Reverse gutterless styles
 - Off-grid equal-width columns
+- Gutterless off-grid equal-width columns
 
-Only the *core grid* is needed, if the other sections aren't being used, it is recommended that they be removed to save on file size. To find the perforation points, find the following line:
+If you're going to use gutters, only the *core grid with offsets* section is needed. If you're going to not use gutters, only the *gutterless grid with offsets* is needed. The rest of the sections can be removed to save on file size. To find the perforation points, find the following line:
 
 ```css
 /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
