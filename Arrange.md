@@ -10,6 +10,7 @@
 - [Responsiveness](Arrange#responsiveness)
 - [Reverse Order](Arrange#reverse-order)
 - [Off-Grid Equal-Width Columns](Arrange#off-grid-equal-width-columns)
+- [Gutterless Grids](Arrange#gutterless-grids)
 - [Reducing File Size](Arrange#reducing-file-size)
 
 
@@ -161,6 +162,21 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
 - The set of `one-eighth` columns don't include widths and offsets for even numbers; for those, you should use the `one-fourth` columns and offsets that come with the standard grid
 - These are called "off-grid" columns because they don't align to the twelve-column grid; each of these sets will work best by themselves (with the noted exception of the `one-eighth` columns); these will, however, work fine on their own or as sub-columns within standard-columned layouts
 
+
+## Gutterless Grids
+
+*Arrange* also comes with all of the features listed above in a format that doesn't use gutters. To remove the gutters from any grid, simply add the `gutterless` class to the container element (the element with a class of either `row` or `container`). Like this:
+
+```html
+<div class="row gutterless">
+    <div class="four columns">
+        <!-- this would be a 1/3-width column -->
+    </div>
+    <div class="eight columns">
+        <!-- this would be a 2/3-width column -->
+    </div>
+</div>
+```
 
 ## Reducing File Size
 
