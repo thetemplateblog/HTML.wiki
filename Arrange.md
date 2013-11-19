@@ -88,7 +88,7 @@ Grids can be nested. That might look something like this:
 </div>
 ```
 
-> **Note:** the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable the column expand to the sub-columns that it holds.
+> **Note:** the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable that column to expand to the sub-columns that it holds.
 
 ## Offsets
 If you want to leave some white space between columns, you'll use the `offset` classes. These use the same set of numbers and number-aliases above, but are prepended by `offset-by-`. For example, let's say you wanted to have two columns, but leave a little room between them, you might do something like this:
