@@ -44,7 +44,7 @@ In its most basic for, *Arrange* will work something like this:
 
 What's happening here:
 
-- An element with the class `row` wraps the columns you wish to set up, this element is responsible for clearing your columns (which are floated) so that as content in the columns expand, the row expands with it
+- An element with the class `row` wraps the columns you wish to set up, this element is responsible for clearing your columns (which are floated) so that as content in the columns expand, the row expands with it; note, you can use the class `container` instead of `row` if that makes more sense to you
 - Child elements with the class `columns` and the number of columns to span are included within, each column element is being floated left
 
 The important thing to note is that the number of columns used add up to twelve.
