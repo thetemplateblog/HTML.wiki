@@ -12,6 +12,7 @@
 - [Off-Grid Equal-Width Columns](Arrange#off-grid-equal-width-columns)
 - [Gutterless Grids](Arrange#gutterless-grids)
 - [Reducing File Size](Arrange#reducing-file-size)
+- [Change Log](Arrange#change-log)
 
 
 ## Getting Started
@@ -196,3 +197,16 @@ If you're going to use gutters, only the *core grid with offsets* section is nee
 ```
 
 Furthermore, the off-grid columns are grouped by their systems. If you only need one of the three systems (either one-fifth, one-seventh, or one-eighth), removing the other two systems is recommended to save on file size.
+
+
+## Change Log
+
+*Arrange* is currently at **version 1.2**. The following are the changes that happened each step of the way:
+
+- **v1.2**
+  - Expand gutters to 4%
+  - Add the gutterless grid
+- **v1.1**
+  - Expand gutters to 3%
+- **v1.0**
+  - Initial release
