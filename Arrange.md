@@ -90,7 +90,9 @@ Grids can be nested. That might look something like this:
 
 > **Note:** the column in the first set of columns that will be holding sub-columns also has a the `row` class applied to it. This will enable that column to expand to the sub-columns that it holds.
 
+
 ## Offsets
+
 If you want to leave some white space between columns, you'll use the `offset` classes. These use the same set of numbers and number-aliases above, but are prepended by `offset-by-`. For example, let's say you wanted to have two columns, but leave a little room between them, you might do something like this:
 
 ```html
@@ -156,7 +158,8 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
    - `five-eighths` for column width, `offset-by-five-eighths` for offset
    - `seven-eighths` for column width, `offset-by-seven-eighths` for offset
 
-#### Notes on these Special Columns
+
+### Notes on these Special Columns
 
 - In the CSS file itself, the these classes are the third section of `arrange.css`; if you aren't going to use these classes, it is recommended this section from the file to save on file-size
 - Each of these sets comes with the same `reverse` option as that of the standard columns
