@@ -12,6 +12,7 @@
 - [Off-Grid Equal-Width Columns](Arrange#off-grid-equal-width-columns)
 - [Gutterless Grids](Arrange#gutterless-grids)
 - [Reducing File Size](Arrange#reducing-file-size)
+- [Oh, Safari](Arrange#oh-safari)
 - [Change Log](Arrange#change-log)
 
 
@@ -200,6 +201,13 @@ If you're going to use gutters, only the *core grid with offsets* section is nee
 ```
 
 Furthermore, the off-grid columns are grouped by their systems. If you only need one of the three systems (either one-fifth, one-seventh, or one-eighth), removing the other two systems is recommended to save on file size.
+
+
+## Oh, Safari
+
+You'll find that these grids don't line up wonderfully well in Safari. They're serviceable, but not perfect. This is due to how the browser rounds decimal places to pick a pixel value to display. The smaller that you're dividing your grid, the more noticeable this will be — for example, making a grid with twelve `one-twelfth` columns won't line up very well against a grid of two `one-half` columns.
+
+Most of the time you're not going to be using grid columns that small, so it shouldn't be a problem. However, know that it's a known thing and there's nothing *Arrange* can do about it.
 
 
 ## Change Log
