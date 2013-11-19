@@ -180,7 +180,7 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
 
 ## Reducing File Size
 
-As noted in some of the above sections, the full code of *Arrange* is perforated into three sections:
+As noted in some of the above sections, the full code of *Arrange* is perforated into six sections:
 
 - The core grid with offsets
 - The gutterless grid with offsets
