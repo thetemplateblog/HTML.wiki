@@ -10,7 +10,7 @@
 - [Responsiveness](Arrange#responsiveness)
 - [Reverse Order](Arrange#reverse-order)
 - [Off-Grid Equal-Width Columns](Arrange#off-grid-equal-width-columns)
-- [Gutterless Grids](Arrange#gutterless-grids)
+- [Collapsed Grids](Arrange#collapsed-grids)
 - [Reducing File Size](Arrange#reducing-file-size)
 - [Oh, Safari](Arrange#oh-safari)
 - [Change Log](Arrange#change-log)
@@ -168,12 +168,12 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
 - These are called "off-grid" columns because they don't align to the twelve-column grid; each of these sets will work best by themselves (with the noted exception of the `one-eighth` columns); these will, however, work fine on their own or as sub-columns within standard-columned layouts
 
 
-## Gutterless Grids
+## Collapsed Grids
 
-*Arrange* also comes with all of the features listed above in a format that doesn't use gutters. To remove the gutters from any grid, simply add the `gutterless` class to the container element (the element with a class of either `row` or `container`). Like this:
+*Arrange* also comes with all of the features listed above in a format that doesn't use gutters. To remove the gutters from any grid, simply add the `collapsed` class to the container element (the element with a class of either `row` or `container`). Like this:
 
 ```html
-<div class="row gutterless">
+<div class="row collapsed">
     <div class="four columns">
         <!-- this would be a 1/3-width column -->
     </div>
@@ -216,7 +216,7 @@ Most of the time you're not going to be using grid columns that small, so it sho
 
 - **v1.2**
   - Expand gutters to 4%
-  - Add the gutterless grid
+  - Add the collapsed grid
 - **v1.1**
   - Expand gutters to 3%
 - **v1.0**
