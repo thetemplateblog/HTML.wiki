@@ -158,7 +158,13 @@ Sometimes you'll need to break out of the twelve-column system, and *Arrange* gi
    - `three-eighths` for column width, `offset-by-three-eighths` for offset
    - `five-eighths` for column width, `offset-by-five-eighths` for offset
    - `seven-eighths` for column width, `offset-by-seven-eighths` for offset
-
+- One-ninth columns (which can be used in conjunction with `one-third` and `two-thirds` columns)
+   - `one-ninth` or `ninth` for column width, `offset-by-one-ninth` or `offset-by-ninth` for offset
+   - `two-ninths` for column width, `offset-by-two-ninths` for offset
+   - `four-ninths` for column width, `offset-by-four-ninths` for offset
+   - `five-ninths` for column width, `offset-by-five-ninths` for offset
+   - `seven-ninths` for column width, `offset-by-seven-ninths` for offset
+   - `eight-ninths` for column width, `offset-by-eight-ninths` for offset
 
 ### Notes on these Special Columns
 
@@ -205,15 +211,17 @@ Furthermore, the off-grid columns are grouped by their systems. If you only need
 
 ## Oh, Safari
 
-You'll find that these grids don't line up wonderfully well in Safari. They're serviceable, but not perfect. This is due to how the browser rounds decimal places to pick a pixel value to display. The smaller that you're dividing your grid, the more noticeable this will be — for example, making a grid with twelve `one-twelfth` columns won't line up very well against a grid of two `one-half` columns.
+You'll find that these grids don't line up wonderfully well in older versions of Safari. They're serviceable, but not perfect. This is due to how the browser rounds decimal places to pick a pixel value to display. The smaller that you're dividing your grid, the more noticeable this will be — for example, making a grid with twelve `one-twelfth` columns won't line up very well against a grid of two `one-half` columns.
 
 Most of the time you're not going to be using grid columns that small, so it shouldn't be a problem. However, know that it's a known thing and there's nothing *Arrange* can do about it.
 
 
 ## Change Log
 
-*Arrange* is currently at **version 1.2**. The following are the changes that happened each step of the way:
+*Arrange* is currently at **version 1.3**. The following are the changes that happened each step of the way:
 
+- **v1.3**
+  - Add 1/9th columns
 - **v1.2**
   - Expand gutters to 4%
   - Add the collapsed grid
